@@ -1,6 +1,6 @@
 {% set name = "param" %}
 {% set python_min = "3.11" %}
-{% set version = "2.5.0" %}
+{% set version = "2.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -10,7 +10,7 @@ package:
 source:
   fn: param-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/p/param/param-{{ version }}.tar.gz
-  sha256: a773b957a41fe8db3196e00d63a58a07ac0486aaf94040f21137cfd425e013d5
+  sha256: 23b36fa5ccf4fc65d6d8a4dfbb17e4ab240e4808f33ad3f80eed8602e3acb282
 
 build:
   number: 0
